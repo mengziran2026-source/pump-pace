@@ -27,9 +27,9 @@ import { BPS, LAMPORTS_PER_SOL, runBot, type BotState, type Batch, type OrderInp
 
 // ---- Tunables (lamports and bps unless the name says otherwise) -----------------------------
 
-const MIN_AGE = 120; // slots since create
-const MIN_RQ = 48n * LAMPORTS_PER_SOL; // real SOL on the curve at entry
-const NET_FLOW = 8n * LAMPORTS_PER_SOL; // net buying over the window that marks a run
+const MIN_AGE = 110; // slots since create
+const MIN_RQ = 45n * LAMPORTS_PER_SOL; // real SOL on the curve at entry
+const NET_FLOW = 7n * LAMPORTS_PER_SOL; // net buying over the window that marks a run
 const FLOW_WINDOW = 10; // trades in the flow window
 const STAKE_SOL = 2n * LAMPORTS_PER_SOL / 5n; // 0.4 SOL
 
