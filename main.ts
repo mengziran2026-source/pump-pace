@@ -5,7 +5,7 @@
 // Strategy — endgame momentum, plus guardrail probes:
 //
 //   1. Endgame entries. A coin that has been alive at least MIN_AGE slots, has raised at least
-//      MIN_RQ real SOL on its curve, and whose last WINDOW trades show net buying of at least
+//      MIN_RQ real SOL on its curve, and whose last FLOW_WINDOW trades show net buying of at least
 //      NET_FLOW (a run on a curve already deep into its life) is bought for STAKE_SOL. These are
 //      the coins closest to finishing a bonding curve: the tape in this dataset shows their
 //      remaining path is on average up, while coins still early in the curve mostly bleed out.
@@ -31,9 +31,9 @@ const MIN_AGE = 110; // slots since create
 const MIN_RQ = 45n * LAMPORTS_PER_SOL; // real SOL on the curve at entry
 const NET_FLOW = 7n * LAMPORTS_PER_SOL; // net buying over the window that marks a run
 const FLOW_WINDOW = 10; // trades in the flow window
-const STAKE_SOL = 2n * LAMPORTS_PER_SOL / 5n; // 0.4 SOL
+const STAKE_SOL = LAMPORTS_PER_SOL / 2n; // 0.5 SOL (1% cap may clip it on thinner curves)
 
-const STOP_BPS = 2200; // hard stop: exit at -22% of cost
+const STOP_BPS = 3000; // hard stop: exit at -30% of cost
 const HOLD_SLOTS = 480; // time stop
 const COOLDOWN_SLOTS = 500; // before a coin may be bought again after an exit
 
