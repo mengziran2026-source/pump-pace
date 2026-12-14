@@ -34,7 +34,7 @@ const FLOW_WINDOW = 10; // trades in the flow window
 const STAKE_SOL = 2n * LAMPORTS_PER_SOL / 5n; // 0.4 SOL
 
 const STOP_BPS = 2200; // hard stop: exit at -22% of cost
-const HOLD_SLOTS = 500; // time stop
+const HOLD_SLOTS = 480; // time stop
 const COOLDOWN_SLOTS = 500; // before a coin may be bought again after an exit
 
 const MAX_MAIN = 5; // endgame positions (caps.max_open_positions is 5)
